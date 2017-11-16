@@ -1,0 +1,1 @@
+The aim of the project is to create mobile telepresense robot.
