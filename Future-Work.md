@@ -1,3 +1,5 @@
 Interesting approach for stereo camera and VR set
+
 https://www.sitepoint.com/bringing-vr-to-web-google-cardboard-three-js/
+
 https://www.sitepoint.com/filtering-reality-with-javascript-google-cardboard/
