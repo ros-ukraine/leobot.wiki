@@ -9,3 +9,7 @@ Hologram ideas
 http://cafundo.tv/diyhologram/diyhologram_sheet_cafundo.pdf
 
 https://www.youtube.com/watch?v=xqCty9yUfO8
+
+Open Source robot sounds libraries
+
+http://metrorobots.com/WillowSounds/
