@@ -2,7 +2,8 @@
 
 **CTRL+SHIFT+O** - ділить екран горизонтально в докер контейнері
 
-**pwd** - print the working directory 
+**pwd** - print the working directory
+ 
 **mc** - FAR
 
 **catkin_make** - перекомпілювання проекту
