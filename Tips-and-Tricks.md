@@ -5,9 +5,13 @@
 **mc** - FAR
 
 **catkin_make** - перекомпілювання проекту
+
 **catkin_create_pkg leobot_test** - створює пакунок треба заповнити package.xml в pycharm Треба одразу комітати!
+
 **catkin_make** - перекомпіляція
+
 **catkin_make install** - інсталяція (наразі перевіряти тільки перед Pull Request)
+
 **catkin_make run_tests** - запуск тестів 
 
 
@@ -21,7 +25,7 @@ VCS->Get->Pull витягає з оновлення git
 
 НовийБранч: F#150_create_feature (F - feature B-Bug)
 
-Закомітати - git->commit-> comment:dummy commit -> commit and push -> push -> пароль
+Закомітати - _git->commit-> comment:dummy commit -> commit and push -> push -> пароль_
 
 На github можна подивитися які зніми в branch (comparing changes).
 
@@ -29,7 +33,7 @@ VCS->Get->Pull витягає з оновлення git
 
 Треба також заповнювати CMakeList - 90% треба викидати
 
-Git->Add (стали зелені файли) -> Git Commit [Directory](щоб відмінити зміни у Git треба Git-> Revert) -> Push
+_Git->Add (стали зелені файли) -> Git Commit [Directory](щоб відмінити зміни у Git треба Git-> Revert) -> Push_
 
 
 
