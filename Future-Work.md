@@ -13,3 +13,7 @@ https://www.youtube.com/watch?v=xqCty9yUfO8
 Open Source robot sounds libraries
 
 http://metrorobots.com/WillowSounds/
+
+ROS Javascript video streaming
+
+http://wiki.ros.org/roslibjs/Tutorials/Publishing%20video%20and%20IMU%20data%20with%20roslibjs
