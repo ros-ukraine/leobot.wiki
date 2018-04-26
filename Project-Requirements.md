@@ -4,8 +4,10 @@ Create simulation of the robot with the following features:
 * Teleoperate robot remotely
 * Automatic obstacles avoidance
  
+# Hardware 1.0
+([Details on Hardware 1.0](https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition))
+
 # Stage #2
-Creation of the physical robot ([Sub-Stage Hardware 1.0](https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition))
 
 Extra functionality:
 * Two way communication
