@@ -5,7 +5,7 @@ Create simulation of the robot with the following features:
 * Automatic obstacles avoidance
  
 # Stage #2
-Creation of the physical robot (Sub-Stage Hardware 1.0 https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition)
+Creation of the physical robot ([Sub-Stage Hardware 1.0](https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition))
 
 Extra functionality:
 * Two way communication
