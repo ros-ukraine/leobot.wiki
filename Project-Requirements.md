@@ -5,7 +5,7 @@ Create simulation of the robot with the following features:
 * Automatic obstacles avoidance
  
 # Stage #2
-Creation of the physical robot.
+Creation of the physical robot (Sub-Stage Hardware 1.0)
 Extra functionality:
 * Two way communication
 * Automatic finding of the charging station
