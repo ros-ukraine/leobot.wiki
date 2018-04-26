@@ -5,7 +5,7 @@ Create simulation of the robot with the following features:
 * Automatic obstacles avoidance
  
 # Hardware 1.0
-([Details on Hardware 1.0](https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition))
+[Details on Hardware 1.0](https://github.com/ros-ukraine/leobot/wiki/Requirements-Hardware-1.0-Exhibition)
 
 # Stage #2
 
