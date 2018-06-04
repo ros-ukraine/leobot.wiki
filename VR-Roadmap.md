@@ -9,5 +9,7 @@ https://en.wikipedia.org/wiki/Technology_roadmap
 # Evaluation of Forward-Looking Technologies
 
 ## Configuration Steps
+Goal: acheive minimal amount of steps required for launching the VR. If some steps are requred for initial configuration it will work better than greater amount of steps to perform by user each time.
+
 ### Initial Configuration
 ### Regular Steps for Launching the VR
