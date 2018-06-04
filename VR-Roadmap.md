@@ -10,6 +10,8 @@ https://en.wikipedia.org/wiki/Technology_roadmap
 
 # Hardware Requirements
 
+Google Cardboard
+
 # Software Requirements
 
 # Evaluation of Forward-Looking Technologies
