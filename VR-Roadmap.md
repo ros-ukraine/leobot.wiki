@@ -8,3 +8,6 @@ https://en.wikipedia.org/wiki/Technology_roadmap
 
 # Evaluation of Forward-Looking Technologies
 
+## Configuration Steps
+### Initial Configuration
+### Regular Steps for Launching the VR
