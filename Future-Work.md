@@ -23,3 +23,5 @@ ROS Embedded
 https://github.com/bosch-ros-pkg/stm32/wiki/ROS-Embedded-Tutorials
 
 https://answers.ros.org/question/259316/how-to-use-ros-and-stm32-communication/
+
+https://github.com/wjwwood/serial
