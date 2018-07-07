@@ -21,3 +21,5 @@ http://wiki.ros.org/roslibjs/Tutorials/Publishing%20video%20and%20IMU%20data%20w
 ROS Embedded
 
 https://github.com/bosch-ros-pkg/stm32/wiki/ROS-Embedded-Tutorials
+
+https://answers.ros.org/question/259316/how-to-use-ros-and-stm32-communication/
