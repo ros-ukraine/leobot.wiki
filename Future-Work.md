@@ -25,3 +25,6 @@ https://github.com/bosch-ros-pkg/stm32/wiki/ROS-Embedded-Tutorials
 https://answers.ros.org/question/259316/how-to-use-ros-and-stm32-communication/
 
 https://github.com/wjwwood/serial
+
+Ominidirectional Wheels
+https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_plugins/include/gazebo_plugins/gazebo_ros_planar_move.h
